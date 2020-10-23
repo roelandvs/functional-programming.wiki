@@ -107,6 +107,7 @@ Ook had ik wat problemen met mn lokale directory correct te plaatsen op github, 
 - Het bestaan van `.parseInt`
 - De opbouw van hexadecimale getallen
 - De hernoeming van de master branch
+- `git push -u origin <branchnaam>` om vaste branch in te stellen waar je naar pusht
 
 <br>
 
