@@ -9,6 +9,8 @@ Ik heb de colleges gevolgd en ben gaan kijken door de datasets om een leuk inzic
 - Case van de Volkskrant leren kennen
 - Zoek vanuit je interesse een inzicht
 
+<br>
+
 # Di 20-10 
 ## Doel
 Vandaag had ik als doel om mijn JS en git kennis weer te verfrissen en om een JSON bestand met de survey data in te laden in mijn JS bestand, zodat ik kon gaan beginnen met filteren van de oog kleur kolom.
@@ -105,6 +107,8 @@ Ook had ik wat problemen met mn lokale directory correct te plaatsen op github, 
 - Het bestaan van `.parseInt`
 - De opbouw van hexadecimale getallen
 - De hernoeming van de master branch
+
+<br>
 
 # Do 22-10
 ## Doel
