@@ -16,7 +16,8 @@ Het was de eerste dag dus niet gelukt om het JSON bestand in te laden.
 - JS/git kennis weer een beetje verfrist
 
 </br>
-## Ma 19-10 
+
+## Di 20-10
 ### Doel
 
 ### Gedaan/Problemen
