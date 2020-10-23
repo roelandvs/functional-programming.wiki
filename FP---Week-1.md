@@ -199,3 +199,7 @@ rgbKleur = rgbKleur.map(kleur => Number(kleur));
 - `parseInt` gebruiken
 - een basic RegEx deel begrijpen
 - Bestaan van `Number()`
+
+<br>
+
+# Vr 23-10
