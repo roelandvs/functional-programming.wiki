@@ -1,4 +1,4 @@
-## Ma 19-10 
+## Di 20-10 
 ### Doel
 Vandaag had ik als doel om mijn JS en git kennis weer te verfrissen en om een JSON bestand met de survey data in te laden in mijn JS bestand, zodat ik kon gaan beginnen met filteren van de oog kleur kolom.
 
@@ -7,20 +7,50 @@ Ik heb opgezocht hoe ik een JSON bestand kan inladen op in een lokaal JS bestand
 
 Om de API in te laden maakte ik een package.json aan en heb ik vervolgens de Fetch package geïnstalleerd en deze vervolgens ingeladen in mijn JS bestand met `import API from 'fetch-api';`. Hier heb je natuurlijk alleen iets aan als je NodeJS gebruikt, maar ik gebruik JS in de browser. 
 
-Het was de eerste dag dus niet gelukt om het JSON bestand in te laden.
+Het was de eerste dag dus niet gelukt om het JSON bestand in te laden. Het college van Robert later op de dag maakte dit wel duidelijk.
 
 ### Geleerd
-- De opdracht van de Volkskrant
 - Fetch werkt alleen als je http/https in de url hebt
 - Het verschil weer begrepen tussen JS in de browser en in Node
 - JS/git kennis weer een beetje verfrist
+- Een JSON bestand kan je omzetten tot een JS bestand en dit via HTML toegankelijk maken voor andere JS bestanden.
 
-</br>
+<br>
 
-## Di 20-10
+## Wo 21-10
 ### Doel
+Vandaag wilde wederom het JSON bestand kunnen inladen en gaan beginnen met het opschonen van de data in de survey.
 
 ### Gedaan/Problemen
+Tijdens het volgen van het college van Laurens werd het mij duidelijker hoe ik het JSON bestand kon inladen en dat er verschillende manieren waren om door de data te loopen om een specifieke waarde zoals `oogKleur` uit het object te kunnen krijgen. Zelf was ik alleen bekend met de standaard `for loop`, dus ik wilde meerdere manieren leren en begrijpen om de key `oogKleur` uit het survey object te halen. 
+
+Ik heb mij gefocust op: 
+- `for loop` (al bekend) 
+- `for-in loop`
+- `for-of loop`
+- `.map`
+
+#### For loop
+```js
+let surveyData = data;
+let oogKleurAntwoord = [];
+
+for (var i = 0; i < surveyData.length; i++) {
+  oogKleurAntwoord.push(surveyData[i].oogKleur);
+};
+```
+De normale for loop was al bekend en gelijk gelukt. Hierbij loop je door het `surveyData` object door de variabele `i` telkens een te verhogen totdat `i` groter is dan het aantal properties is `surveyData`. De uitkomsten van de loop worden vervolgens in de array `oogKleurAntwoord` gepusht.
+
+#### For-in loop
+```js
+let surveyData = data;
+let oogKleurAntwoord = [];
+
+for (answer in surveyData) {
+  oogKleurAntwoord.push(surveyData[answer].oogKleur);
+}
+```
+Een for-in loop is een andere manier van de for loop schrijven waarbij `answer` dient als een vervanging van de variabele `i`. Als je `answer` dus in een `console.log` zie je dat `answer` een variabel is die steeds optelt. Een voordeel van `for-in` t.o.v een normale `for` loop is dat je niet zelf hoeft te noteren tot welke waarde van de `answer` variabele er geteld moet worden.
 
 ### Geleerd
 
