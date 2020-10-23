@@ -50,7 +50,25 @@ for (answer in surveyData) {
   oogKleurAntwoord.push(surveyData[answer].oogKleur);
 }
 ```
-Een for-in loop is een andere manier van de for loop schrijven waarbij `answer` dient als een vervanging van de variabele `i`. Als je `answer` dus in een `console.log` zie je dat `answer` een variabel is die steeds optelt. Een voordeel van `for-in` t.o.v een normale `for` loop is dat je niet zelf hoeft te noteren tot welke waarde van de `answer` variabele er geteld moet worden.
+Een for-in loop is bijna een andere manier van de for loop schrijven waarbij `answer` dient als een vervanging van de variabele `i`. Als je `answer` dus in een `console.log` plaatst zie je dat `answer` een variabel is die steeds optelt. Een voordeel van `for-in` t.o.v een normale `for` loop is dat je niet zelf hoeft te noteren tot welke waarde van de `answer` variabele er geteld moet worden. Je kunt echter een `for-in` loop alleen gebruiken bij het loopen over objecten aangezien het over de `key` properties loopt. Het is dus niet te gebruiken voor arrays.
+
+#### For-of loop
+```js
+let surveyData = data;
+let oogKleurAntwoord = [];
+
+for (answer of surveyData) {
+  oogKleurAntwoord.push(answer.oogKleur);
+};
+```
+Bij for-of dient `answer` niet als een cijfer die loopt door het object, maar weergeeft het gelijk de waardes. Als je dus `answer` in een `console.log` stopt krijg je gelijk de waarde van de key, en niet de index. Een `for-of` loop is dus wel te gebruiken om de waardes uit een array te krijgen.
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration
+
+#### Map
+```js
+const oogKleurAntwoord = surveyData.map(answer => answer.oogKleur.toUpperCase().replace(/ /g, ''));
+```
+`Map` maakt een nieuwe array aan door de `key` en `value` van een object te onthouden. In deze gemaakte array worden de values geplaatst die je specificeert. Zo wordt er hier een array gemaakt met de waarde van `oogKleur` in hoofdletters, en worden alle spaties ook vervangen door niets. De werking van `.map` begrijp ik nog niet helemaal exact, maar ik kan het wel gebruiken.
 
 ### Geleerd
 
