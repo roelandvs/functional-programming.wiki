@@ -6,6 +6,8 @@
 * **[Different loops]()**
 * **[.map(), .reduce(), .filter() (leeg)]()**
 * **[API (leeg)]()**
+* **[Functional Programming (leeg)]()**
+
 
 ## Standups
 * **[Week 1](https://github.com/roelandvs/functional-programming/wiki/FP---Week-1)**
