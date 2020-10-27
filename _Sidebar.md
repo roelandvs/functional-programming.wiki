@@ -9,4 +9,4 @@
 
 ## Standups
 * **[Week 1](https://github.com/roelandvs/functional-programming/wiki/FP---Week-1)**
-* **[Week 2 (leeg)]()**
+* **[Week 2](https://github.com/roelandvs/functional-programming/wiki/Standups-Week-2)**
