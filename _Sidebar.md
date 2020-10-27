@@ -5,3 +5,4 @@
 ## Onderzoek
 
 ## Standups
+* **[Week 1](https://github.com/roelandvs/functional-programming/wiki/FP---Week-1)**
