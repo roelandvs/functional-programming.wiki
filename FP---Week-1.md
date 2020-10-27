@@ -204,3 +204,12 @@ rgbKleur = rgbKleur.map(kleur => Number(kleur));
 <br>
 
 # Vr 23-10
+## Doel
+Wiki en README maken.
+
+## Gedaan/Problemen
+Ik heb de standups van deze week en heb onderzoek over meerdere loops genoteerd.
+
+## Geleerd
+- Markdown kennis verfrist
+
