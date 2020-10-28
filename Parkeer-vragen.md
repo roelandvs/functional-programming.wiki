@@ -1,17 +1,31 @@
 # Vragen
 
 **Heeft ____ invloed op de prijs van een parkeerplek?**
-
-Helaas is prijs aan niks te koppelen... :(
-
-(Tariefdeel) (Geometrie gebied)
 - Rolstoel toegankelijkheid 
 - Aanwezigheid oplaad palen
 - Aantal plekken op parkeerplaats/garage
 - Soorten betaalmethode
 - Locatie 
 
+(Tariefdeel) (Geometrie gebied)
 
+Ik had graag gekeken naar of de toegankelijkheid van rolstoelen invloed had op de prijs van parkeergebieden, aangezien het wellicht meer kost om een parkeergebied rolstoel toegankelijk te maken. Dit zou dan oneerlijk kunnen worden ervaren voor mensen met die iemand met een rolstoel in de auto hebben, aangezien ze altijd meer moeten betalen. 
+
+Helaas kun je de prijs (in dataset Tariefdeel) niet koppelen aan een andere dataset aangezien je geen individuele parkeerplaatsen er uit kunt halen. Je kunt allen AreaManagerId zien (deze weergeeft gebiedsbeheerder/parkeerplaats eigenaar) maar deze hebben meerdere parkeerplaatsen (die je niet van elkaar kunt onderscheiden), dus je kunt alleen de prijs berekenen per eigenaar, en niet van unieke parkeergebieden.
+
+<br>
+
+### Welke gemeentes/steden houden het meeste rekening met de rolstoel toegankelijkheid van parkeergebieden?
+- Hoeveel procent van de parkeergebieden is rolstoel toegankelijk?
+- Is er een groot verschil tussen steden en dorpen?
+- Is er een relatie tussen aantal rolstoel toegankelijke parkeergebieden en bevolkingsdichtheid?
+- Is er een relatie tussen aantal rolstoel toegankelijke parkeergebieden en leeftijd van bevolking?
+
+<br>
+
+## Meer vragen
+**Welke gemeentes/steden houden het meeste rekening met de rolstoel toegankelijkheid van parkeerplaatsen?**
+- (Specificaties parkeergebied) + (Geometrie gebied)
 
 <br>
 
@@ -28,8 +42,3 @@ Helaas is prijs aan niks te koppelen... :(
 **Waar kun je het beste wonen als je een elektrische auto hebt? (Aantal oplaad palen per inwoner)**
 - (Specificaties parkeergebied) + (Geometrie gebied)
 
-<br>
-
-**Welke gemeentes/steden houden het meeste rekening met de rolstoel toegankelijkheid van parkeerplaatsen?**
-- (Specificaties parkeergebied) + (Geometrie gebied)
-- 
