@@ -1,6 +1,6 @@
 # Vragen
 
-### Heeft ____ invloed op de prijs van een parkeerplek? (TARIEFDEEL) (GEOMETRIE GEBIED)
+**Heeft ____ invloed op de prijs van een parkeerplek? (TARIEFDEEL) (GEOMETRIE GEBIED)**
 Helaas is prijs aan niks te koppelen... :(
 - Rolstoel toegankelijkheid 
 - Aanwezigheid oplaad palen
@@ -8,14 +8,23 @@ Helaas is prijs aan niks te koppelen... :(
 - Soorten betaalmethode
 - Locatie
 
-### Is er een relatie tussen het aantal oplaad palen en het aantal taxichauffeurs? (Niet met deze data mogelijk)
-- (SPECIFICATIES PARKEERGEBIED) + (GEOMETRIE GEBIED) + (Externe dataset)
-### Hoe is de verdeling van aantal parkeerplaatsen per 100 inwoners rond Nederland?
-- (SPECIFICATIES PARKEERGEBIED) + (GEOMETRIE GEBIED) + (Externe dataset met inwoners)
+<br>
 
-### Waar kun je het beste wonen als je een elektrische auto hebt? (Aantal oplaad palen per inwoner) 
-- (SPECIFICATIES PARKEERGEBIED) + (GEOMETRIE GEBIED)
+**Is er een relatie tussen het aantal oplaad palen en het aantal taxichauffeurs? (Niet met deze data mogelijk)**
+- (Specificaties parkeergebied) + (Geometrie gebied) + (Externe dataset)
 
-### Welke gemeentes/steden houden het meeste rekening met de rolstoel toegankelijkheid van parkeerplaatsen? 
-- (SPECIFICATIES PARKEERGEBIED) + (GEOMETRIE GEBIED)
+<br>
+
+**Hoe is de verdeling van aantal parkeerplaatsen per 100 inwoners rond Nederland?**
+- (Specificaties parkeergebied) + (Geometrie gebied) + (Externe dataset met inwoners)
+
+<br>
+
+Waar kun je het beste wonen als je een elektrische auto hebt? (Aantal oplaad palen per inwoner) 
+- (Specificaties parkeergebied) + (Geometrie gebied)
+
+<br>
+
+**Welke gemeentes/steden houden het meeste rekening met de rolstoel toegankelijkheid van parkeerplaatsen?**
+- (Specificaties parkeergebied) + (Geometrie gebied)
 - 
