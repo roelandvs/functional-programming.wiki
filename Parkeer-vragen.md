@@ -1,6 +1,6 @@
 # Vragen
 
-**Heeft ____ invloed op de prijs van een parkeerplek?**
+### Heeft ____ invloed op de prijs van een parkeerplek?
 - Rolstoel toegankelijkheid 
 - Aanwezigheid oplaad palen
 - Aantal plekken op parkeerplaats/garage
@@ -15,11 +15,15 @@ Helaas kun je de prijs (in dataset Tariefdeel) niet koppelen aan een andere data
 
 <br>
 
+Momenteel gekozen onderwerp:
 ### Welke gemeentes/steden houden het meeste rekening met de rolstoel toegankelijkheid van parkeergebieden?
 - Hoeveel procent van de parkeergebieden is rolstoel toegankelijk?
 - Is er een groot verschil tussen steden en dorpen?
 - Is er een relatie tussen aantal rolstoel toegankelijke parkeergebieden en bevolkingsdichtheid?
 - Is er een relatie tussen aantal rolstoel toegankelijke parkeergebieden en leeftijd van bevolking?
+
+**Verwachting**
+Ik denk dat er 
 
 <br>
 
