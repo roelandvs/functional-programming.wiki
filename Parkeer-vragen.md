@@ -1,12 +1,17 @@
 # Vragen
 
-**Heeft ____ invloed op de prijs van een parkeerplek? (TARIEFDEEL) (GEOMETRIE GEBIED)**
+**Heeft ____ invloed op de prijs van een parkeerplek?**
+
 Helaas is prijs aan niks te koppelen... :(
+
+(Tariefdeel) (Geometrie gebied)
 - Rolstoel toegankelijkheid 
 - Aanwezigheid oplaad palen
 - Aantal plekken op parkeerplaats/garage
 - Soorten betaalmethode
-- Locatie
+- Locatie 
+
+
 
 <br>
 
@@ -20,7 +25,7 @@ Helaas is prijs aan niks te koppelen... :(
 
 <br>
 
-Waar kun je het beste wonen als je een elektrische auto hebt? (Aantal oplaad palen per inwoner) 
+**Waar kun je het beste wonen als je een elektrische auto hebt? (Aantal oplaad palen per inwoner)**
 - (Specificaties parkeergebied) + (Geometrie gebied)
 
 <br>
