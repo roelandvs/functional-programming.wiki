@@ -12,7 +12,10 @@ Helaas is prijs aan niks te koppelen... :(
 - (SPECIFICATIES PARKEERGEBIED) + (GEOMETRIE GEBIED) + (Externe dataset)
 ### Hoe is de verdeling van aantal parkeerplaatsen per 100 inwoners rond Nederland?
 - (SPECIFICATIES PARKEERGEBIED) + (GEOMETRIE GEBIED) + (Externe dataset met inwoners)
+
 ### Waar kun je het beste wonen als je een elektrische auto hebt? (Aantal oplaad palen per inwoner) 
 - (SPECIFICATIES PARKEERGEBIED) + (GEOMETRIE GEBIED)
-### Waar kun je het best wonen als je parkeerplaats rolstoel toegankelijk moet zijn? 
+
+### Welke gemeentes/steden houden het meeste rekening met de rolstoel toegankelijkheid van parkeerplaatsen? 
 - (SPECIFICATIES PARKEERGEBIED) + (GEOMETRIE GEBIED)
+- 
