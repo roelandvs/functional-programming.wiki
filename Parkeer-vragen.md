@@ -2,7 +2,7 @@
 
 ### Heeft ____ invloed op de prijs van een parkeerplek? (TARIEFDEEL) (GEOMETRIE GEBIED)
 Helaas is prijs aan niks te koppelen... :(
-- Aanwezigheid gehandicapten plek 
+- Rolstoel toegankelijkheid 
 - Aanwezigheid oplaad palen
 - Aantal plekken op parkeerplaats/garage
 - Soorten betaalmethode
