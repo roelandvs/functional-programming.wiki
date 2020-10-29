@@ -25,3 +25,4 @@ rgbKleur = rgbKleur.map(kleur => Number(kleur));
 
 
 ## Filter()
+Filter maakt net als map een nieuwe array aan. De nieuwe array bestaat uit waardes die voldoen aan de functie die je gebruikt in de `.filter()`. Om filter te kunnen toepassen moet je dus een bestaande array hebben en een functie schrijven.
