@@ -4,8 +4,8 @@
 * **[Onderzoeksvragen](https://github.com/roelandvs/functional-programming/wiki/Parkeer-vragen)**
 
 ## Onderzoek
-* **[Different loops](https://github.com/roelandvs/functional-programming/wiki/FP---Week-1)**
-* **[.map(), .reduce(), .filter() (leeg)]()**
+* **[Different loops, dit moet ik nog opsplitsen](https://github.com/roelandvs/functional-programming/wiki/FP---Week-1)**
+* **[.map(), .reduce(), .filter()](https://github.com/roelandvs/functional-programming/wiki/Functions-Research)**
 * **[API (leeg)]()**
 * **[Functional Programming (leeg)]()**
 
