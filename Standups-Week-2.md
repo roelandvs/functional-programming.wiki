@@ -26,7 +26,7 @@ Ik heb vandaag de README geschreven, en een structuur in mijn wiki sidebar toege
 
 <br>
 
-# Ma 26-10 
+# Wo 28-10 
 ## Doel
 Vandaag wilde ik onderzoek gaan doen naar meerdere onderwerpen zoals map(), filter(), reduce() en ook naar functional programming in het algemeen. Verder wil ik ook gaan kijken of het mij lukt om data op te halen via de API. Dus ik wil gaan beginnen met coderen. Als het mij lukt zou ik ook een richting willen bedenken waar ik me ook op kan focussen binnen de datasets, maar eerst wil ik graag de basis in het communiceren met de API en meerdere onderwerpen van JS leggen voordat ik daarmee aan de slag ga.
 
@@ -38,4 +38,13 @@ Ik heb een aantal onderwerpen bedacht rond de datasets, en veel tijd besteed aan
 ## Geleerd
 - Een basis gelegd over `modules`
 - De datasets met elkaar verbinden door de `AreaId`
-- Met stres om leren gaan en mijn doelen uit te stellen
+
+<br>
+
+# Do 29-10 
+## Doel
+Vandaag wilde ik onderzoek gaan doen naar meerdere delen van JS zoals `map()`, `reduce()`, `filter()` en ook naar de defintie van Functional Programming en of ik dit wel toepas. Als ik ti
+
+## Gedaan/Problemen
+
+## Geleerd
