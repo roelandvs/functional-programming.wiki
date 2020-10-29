@@ -1,0 +1,27 @@
+## Map()
+De `map()` methode maakt een nieuwe array aan op basis van de meegegeven functie die wordt toegepast op de elementen in de originele array. Je gebruikt `map()` dus niet als je wil dat er geen nieuwe array aangemaakt wordt. Hiervoor gebruik je `forEach` die vrijwel hetzelfde doet als `map()`, alleen maakt hij geen nieuwe array aan. Zowel `map()` als `forEach` zijn alleen toe te passen op arrays.
+
+In mijn (survey data) project heb ik map toegepast om uit de complete survey data de oogkleur te halen en in een array te stoppen. Verder haal ik ook gelijk alle spaties uit de antwoorden en zet ik alles om naar hoofdletters.
+```js
+//deze data komt uit een ander lokaal JS bestand
+let surveyData = data;
+
+const oogKleurAntwoord = surveyData.map(answer => answer.oogKleur.toUpperCase().replace(/ /g, ''));
+```
+**Verbeterpunten op deze code:** Ik kan het omzetten van de waardes naar hoofdletter en verwijderen van spaties beter in aparte functies plaatsen om de code beter te kunnen hergebruiken en meer te voldoen aan functional programming.
+
+Ook gebruik ik momenteel map om een array te overschrijven waarin de waardes in `strings` worden veranderd naar `numbers`.
+```js
+let rgbKleur = kleurHex.match(/(\d[\d]*)/g);
+rgbKleur = rgbKleur.map(kleur => Number(kleur));
+```
+**Verbeterpunten op deze code:** Tijdens dit onderzoek ben ik er dus achter gekomen dat ik hier beter `forEach` kan gebruiken aangezien ik geen nieuwe array wil maken.
+
+[Bron: MDN](https://developer.mozilla.org/nl/docs/Web/JavaScript/Reference/Global_Objects/Array/map)
+
+<br>
+
+## Replace()
+
+
+## Filter()
