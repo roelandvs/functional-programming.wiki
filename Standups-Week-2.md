@@ -7,7 +7,6 @@ iets
 
 ## Geleerd
 - Verfrissing kennis async await en promises
-- 
 
 <br>
 
