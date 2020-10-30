@@ -48,3 +48,9 @@ Vandaag wilde ik onderzoek gaan doen naar meerdere delen van JS zoals `map()`, `
 ## Gedaan/Problemen
 
 ## Geleerd
+
+# Vr 30-10 
+## Doel
+## Gedaan/Problemen
+## Geleerd
+
