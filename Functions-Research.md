@@ -24,6 +24,20 @@ rgbKleur = rgbKleur.map(kleur => Number(kleur));
 ## Reduce()
 Reduce is een functie die 2 argumenten gebruikt. Een `accumulator` en een `value`. De accumulator is het getal waarmee je wil dat de array begint. Als je geen accumulator mee geeft dan wordt de eerste waarde van een array gebruikt als accumulator gebruikt. Met reduce kun je kun je uit een array met getallen een enkele waarde halen zoals de totale waarde van de array opgeteld, het kleinste/grootste getal of de gemiddelde waarde van de array elementen.
 
+Voorbeeld:
+
+```js
+let waardes = [1, 2, 3, 4, 5, 6];
+
+function optellenDieHandel(acc, val) {
+  return acc + val;
+}
+
+let antwoord = waardes.reduce(optellenDieHandel);
+
+console.log(antwoord); // 21
+```
+
 [Bron: The Coding Train](https://www.youtube.com/watch?v=-LFjnY1PEDA&ab_channel=TheCodingTrain)
 
 
