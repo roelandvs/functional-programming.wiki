@@ -25,4 +25,35 @@ rgbKleur = rgbKleur.map(kleur => Number(kleur));
 
 
 ## Filter()
-Filter maakt net als map een nieuwe array aan. De nieuwe array bestaat uit waardes die voldoen aan de functie die je gebruikt in de `.filter()`. Om filter te kunnen toepassen moet je dus een bestaande array hebben en een functie schrijven.
+Filter maakt net als map een nieuwe array aan. De nieuwe array bestaat uit waardes die voldoen aan de functie die je gebruikt in de `.filter()`. Om filter te kunnen toepassen moet je dus een bestaande array hebben en een functie schrijven die aangeeft waar de elementen in de array aan moeten voldoen. Deze functie moet true of false returnen waarbij de elementen in die true zijn in een nieuwe array geplaatst worden, en de elementen die false zijn worden verworpen. 
+
+Voorbeeld:
+
+```js
+var arr = [
+  { id: 15 },
+  { id: -1 },
+  { id: 0 },
+  { id: 3 },
+  { id: 12.2 },
+  { },
+  { id: null },
+  { id: NaN },
+  { id: 'undefined' }
+];
+
+var invalidEntries = 0;
+
+function filterByID(obj) {
+  if ('id' in obj && typeof(obj.id) === 'number' && !isNaN(obj.id)) {
+    return true;
+  } else {
+    invalidEntries++;
+    return false;
+  }
+}
+
+var arrByID = arr.filter(filterByID);
+```
+
+[Bron: MDN](https://developer.mozilla.org/nl/docs/Web/JavaScript/Reference/Global_Objects/Array/filter)
