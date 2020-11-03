@@ -1,2 +1,2 @@
 # Promise.all()
-`Promise.all()` heeft een array nodig om te functioneren. En wacht op alle promises zodat ze in een keer beschikbaar worden.
+`Promise.all()` is zelf een promise die een array nodig heeft als input. Deze promise wordt resolved wanneer alle promises uit de array resolved zijn of een rejected worden. Een interessant punt van Promise.all is dat de volgorde waarin de promises in de array staan behouden wordt, ondanks dat de ene promise afgerond is dan de andere. 
