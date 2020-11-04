@@ -27,4 +27,15 @@ Ik moet er nu voor gaan zorgen dat de opschoon functie meerdere argumenten accep
 - `Promise.all` begrijpen en deze gebruiken wanneer het nodig is
 - `.then()` netjes te chainen
 - Functional programming beter toe te passen met hulp van Jonah en Vincent
-- 
+
+# Wo 04-11-20
+## Doel
+Vandaag wilde ik mijn concept uitwerken in schetsen en er voor zorgen dat de datasets gecombineerd en gestructureerd zijn.
+
+## Gedaan/Problemen
+Vandaag ben ik compleet vast komen te zitten. Ik ben begonnen met het bedenken hoe ik mijn concept wilde visualiseren, en kwam er achter dat ik externe data nodig heb die de inwoners van steden en wellicht ook de gemiddelde leeftijd er van weergeeft. Ik ben lang bezig geweest met deze data zoeken en heb veel geprobeerd om met de StatLine API te communiceren. Deze API geeft echter apart gestructureerde data waarbij je meerdere fetches moet doen. Vervolgens kwam ik er achter dat de externe data niet via een API hoeft te komen.
+
+Ik kon dus de data van CBS gaan gebruiken. Totdat ik er op gewezen werd dat deze data niet over steden gaat, maar over gemeentes en de data van RDW gaat over steden. Momenteel loop ik dus vast op mijn concept omdat ik de data die ik er voor nodig heb niet kan vinden. Verder heb ik vandaag ook niet verder kunnen werken met mijn code waardoor ik daar op achter loop, en met d3 en mijn schetsen loop ik ook nog achter. Stres begint dus zeker toe te nemen aangezien ik vast loop met mijn concept en achter kom te lopen.
+
+## Geleerd
+- De data voor mijn concept is momenteel incompleet en lastig te vinden en druk neem toe
