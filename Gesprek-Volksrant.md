@@ -18,3 +18,4 @@ Interactiviteit:
 - Je kan selecteren op rolstoel toegankelijke parkeergarages of niet
 - Je kan op plaatsnaam filteren
 - Je kan filteren op aantal inwoners
+- Door te hoveren over bubbles krijg je meer informatie over de parkeerplaats
