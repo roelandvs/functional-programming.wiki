@@ -3,7 +3,7 @@
 ### Welke gemeentes/steden houden het meeste rekening met de rolstoel toegankelijkheid van parkeergebieden?
 - Hoeveel procent van de parkeergebieden is rolstoel toegankelijk?
 - Is er een groot verschil tussen steden en dorpen?
-- Is er een relatie tussen aantal rolstoel toegankelijke parkeergebieden en bevolkingsdichtheid?
+- Is er een relatie tussen aantal rolstoel toegankelijke parkeergebieden en aantal inwoners?
 - Is er een relatie tussen aantal rolstoel toegankelijke parkeergebieden en leeftijd van bevolking?
 
 ### Verwachting
