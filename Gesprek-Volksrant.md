@@ -6,9 +6,6 @@
 - Is er een relatie tussen aantal rolstoel toegankelijke parkeergebieden en aantal inwoners?
 - Is er een relatie tussen aantal rolstoel toegankelijke parkeergebieden en leeftijd van bevolking?
 
-### Verwachting
-Ik denk dat er rond dorpen relatief meer parkeerplaatsen zijn die toegankelijk zijn voor rolstoelen. Dit denk ik omdat er daar meer ruimte is om parkeerplaatsen te maken voor en de grond daar goedkoper is. Verder is de leeftijd daar hoger wat er voor zorgt dat er meer mensen in rolstoelen zullen zitten. 
-
 <br>
 
 ### Schets
