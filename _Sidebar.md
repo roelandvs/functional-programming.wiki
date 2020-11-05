@@ -2,6 +2,7 @@
 * **[Home](https://github.com/roelandvs/functional-programming/wiki)**
 * **[Debriefing](https://github.com/roelandvs/functional-programming/wiki/Debriefing)**
 * **[Onderzoeksvragen](https://github.com/roelandvs/functional-programming/wiki/Parkeer-vragen)**
+* **[Gesprek Volkskrant](https://github.com/roelandvs/functional-programming/wiki/Gesprek-Volksrant)**
 
 ## Onderzoek
 * **[Different loops, dit moet ik nog opsplitsen](https://github.com/roelandvs/functional-programming/wiki/FP---Week-1)**
