@@ -39,3 +39,22 @@ Ik kon dus de data van CBS gaan gebruiken. Totdat ik er op gewezen werd dat deze
 
 ## Geleerd
 - De data voor mijn concept is momenteel incompleet en lastig te vinden en druk neem toe
+
+# Do 05-11-20
+## Doel
+Ik had als doel vandaag om een concept te kunnen presenteren de Volkskrant en vooral om niet meer in de knoop te zitten met de data die ik niet kan vinden.
+
+## Gedaan/Problemen
+In de ochtend ben ik aan de gang gegaan met schetsen om een concept te kunnen laten zien aan de volkskrant. Met de feedback van de Volkskrant hoop ik vervolgens verder te kunnen gaan met het concept. Ik heb vandaag verder gecodeerd en het is gelukt om alle data samen te voegen in een object, zodat ik alleen de nuttige data nog over heb, en dit allemaal op een plaat heb. Tijdens het samenvoegen ben ik er echter achter gekomen dat er slechts 13 parkeerplaatsen tussen de datasets overeenkomen die rolstoel toegankelijk zijn. Dit is te weinig voor een visualisatie, ik zal dus met de geo-data punten aan de slag moeten gaan en deze naar de Google API moeten sturen om de stad terug te krijgen.
+ 
+Feedback Volkskrant:
+1. Zet een stap terug: Kijk naar de interessante punten in de data die je hebt. Kijk naar vergelijking steden, parkeeraanbieders etc.
+2. Data zoals inwoners en leeftijd is niet nodig, houd het simpel.
+3. Het is wellicht beter om meerdere simpele visualisaties te maken die een goed verhaal vertellen dan een ingewikkelde.
+
+Ik vond dit fijne feedback waar ik het ook wel mee eens was. Deze feedback help ook met verder gaan, aangezien ik geen data nodig heb van inwoners en leeftijd. Het enige is dat ik om inzichten in de data te kunnen krijgen eerst de locatie moet weten van de parkeerplaatsen. Ik zal dus eerst de geolocaties moeten filteren met JS om dit inzicht te kunnen krijgen. Dit zal dus morgen moeten gebeuren. Ook wil ik morgen gaan beginnen met D3. 
+
+## Geleerd
+- Objecten mergen met behulp van `...<object>`
+- Data moet ik opnieuw bekijken voor interessante inzichten
+- Ik moet de Google Maps API gaan gebruiken om stadsnamen te vinden
