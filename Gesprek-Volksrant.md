@@ -18,8 +18,3 @@ Interactiviteit:
 - Je kan selecteren op rolstoel toegankelijke parkeergarages of niet
 - Je kan op plaatsnaam filteren
 - Je kan filteren op aantal inwoners
-
-### Vragen
-- Is dit een juiste chart type om dit te visualiseren?
-- Wellicht is gem. leeftijd en aantal inwoners niet beschikbaar, in wat voor visualisatie zou ik dit kunnen laten zien?
-- 
