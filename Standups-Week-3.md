@@ -58,3 +58,16 @@ Ik vond dit fijne feedback waar ik het ook wel mee eens was. Deze feedback help 
 - Objecten mergen met behulp van `...<object>`
 - Data moet ik opnieuw bekijken voor interessante inzichten
 - Ik moet de Google Maps API gaan gebruiken om stadsnamen te vinden
+
+<br>
+
+# Vr 06-11-20
+## Doel
+De geo locaties (lng, lat) uit de nieuwe RDW dataset filteren. Ik zal deze geo locaties daarna toe moeten voegen/moeten mergen met de objecten die ik al heb. Vervolgens moet ik een API vinden om geolocaties naar te sturen en een stadsnaam terug krijgen. 
+
+## Gedaan/Problemen
+Het is gelukt om een functie te schrijven die geo locaties filtert uit de dataset en deze data vervolgens te mergen met de data die ik al had staan. Ik zal nu een API moeten vinden die ik kan gebruiken om de data uit te krijgen. De `Google Maps API` gaat hem niet worden aangezien ik creditcard gegevens in moet voeren om een account aan te maken, maar ik heb geen creditcard.
+
+## Geleerd
+- nieuwe waardes aan een object toe voegen door door een object te mappen en bij elke entry: `entry.keyName = variabel` te doen
+
