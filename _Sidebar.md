@@ -14,3 +14,4 @@
 * **[Week 1](https://github.com/roelandvs/functional-programming/wiki/FP---Week-1)**
 * **[Week 2](https://github.com/roelandvs/functional-programming/wiki/Standups-Week-2)**
 * **[Week 3](https://github.com/roelandvs/functional-programming/wiki/Standups-Week-3)**
+* **[Week 4](https://github.com/roelandvs/functional-programming/wiki/Standups-Week-4)**
