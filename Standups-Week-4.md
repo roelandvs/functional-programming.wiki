@@ -52,7 +52,7 @@ In Chrome kan je `console.save(array/object, "bestandsnaam.json")` te doen en di
 
 <br>
 
-# Ma 09-11-20
+# Di 10-11-20
 ## Doel
 De twee datasets te mergen op basis van de long/lat gegevens en vervolgens de objecten helemaal opschonen zodat ze klaar zijn voor D3. Vervolgens wil ik zo ver mogelijk komen met een bar chart maken in D3.
 
@@ -64,4 +64,5 @@ Vervolgend ben ik aan de slag gegaan met de D3 video's van Curran. Ik ben moment
 ## Geleerd
 - De API stuurt niet dezelfde coordinaten terug
 - een basis in D3 waarmee ik kan beginnen
+- een simpele `reduce` functie in mijn code toe te passen
 
