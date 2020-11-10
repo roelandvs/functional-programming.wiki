@@ -49,3 +49,19 @@ In Chrome kan je `console.save(array/object, "bestandsnaam.json")` te doen en di
 - Een dynamische url creëren die elke keer een nieuwe fetch naar de API doet.
 - Ik heb geleerd dat ik met npm package [parcel](https://parceljs.org/getting_started.html) npm packages kan gebruiken in combinatie met JS in de browser en ook in modules kan werken. 
 - Ik heb geleerd om een JS object om te zetten in een JSON bestand met `console.save(____, ____)` in combinatie met een [Chrome Snippet](https://coderwall.com/p/prhwzg/add-console-save-to-chrome) waardoor ik alle gefetchde data van de API om kon zetten in een JSON bestand en deze lokaal in te laden.
+
+<br>
+
+# Ma 09-11-20
+## Doel
+De twee datasets te mergen op basis van de long/lat gegevens en vervolgens de objecten helemaal opschonen zodat ze klaar zijn voor D3. Vervolgens wil ik zo ver mogelijk komen met een bar chart maken in D3.
+
+## Gedaan/Problemen
+Ik begon met functies schrijven om de twee arrays met objecten (datasets) te kunnen samenvoegen op basis van de geo coordinaten. Dit lukte niet, en het duurde redelijk lang om er achter te komen waarom. Het bleek dat de geo coordinaten die de API terug stuurde net anders waren dan de coordinaten die ik er heen stuurde. Hierdoor kon ik niet uitvinden welke objecten bij elkaar hoorde. Gelukkig realiseerde ik me dat de objecten van beide arrays op dezelfde volgorde zouden moeten staan. Gelukkig was dit zo en kon ik ze op basis van index met elkaar mergen.
+
+Vervolgend ben ik aan de slag gegaan met de D3 video's van Curran. Ik ben momenteel bezig met de bar chart, en ik gebruik hierin mijn eigen data waardoor dit een goede basis vormt voor de datavisualisatie die ik wil gaan vormen.
+
+## Geleerd
+- De API stuurt niet dezelfde coordinaten terug
+- een basis in D3 waarmee ik kan beginnen
+
