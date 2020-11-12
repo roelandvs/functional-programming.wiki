@@ -1,40 +1,7 @@
 # Gedaan in weekend:  
 
 In het weekend heb ik een API gevonden waar ik het me lukt om een correcte fetch te doen en data terug te krijgen. (OpenCage Geocoding API)
-
-Het enige is dat deze API het aantal request beperkt met:
-- 2500 requests per dag
-- 1 request per seconde
-
-Ik heb dus een script geschreven die telkens een nieuwe url genereert met de longitude en latitude van een specifieke locatie (`createAPIUrl`). Vervolgens wordt elke link om de 2 seconde gestuurd naar een functie die de fetch uit voert om er dus voor te zorgen dat ik niet te frequent een fetch doe:
-```js
-getData(endpoints)
-	.then(response => makeJSON(response))
-	.then(RDWData => filterEntries(RDWData, usefullColumns))
-	.then(RDWFilteredEntries => mergeObjects(RDWFilteredEntries))
-	.then(RDWSingleObject => filterGeoLocations(RDWSingleObject))
-	.then(RDWFilteredObject => createAPIUrl(RDWFilteredObject))
-
-// delayed forEach loop from https://travishorn.com/delaying-foreach-iterations-2ebd4b29ad30
-function createAPIUrl(dataset) {
-	dataset.forEach((entry, i) => {
-		setTimeout(() => {
-			const geoData = entry.lat + '+' + entry.lng;
-			const APIUrl = 'https://api.opencagedata.com/geocode/v1/json?q=' + geoData + '&key=' + process.env.API_KEY;
-			fetchAPI(APIUrl);
-		}, i * 2000)
-	})
-};
-
-function fetchAPI(url) {
-	const APIAnswer = fetch(url);
-	APIAnswer.then(answer => {
-		turnToJSON(answer);
-	});
-};
-```
-
-<br>
+Dit is [hier](https://github.com/roelandvs/frontend-data/wiki/OpenCage-Geocoding-API) te vinden op een aparte pagina.
 
 # Ma 09-11-20
 ## Doel
@@ -66,3 +33,14 @@ Vervolgend ben ik aan de slag gegaan met de D3 video's van Curran. Ik ben moment
 - een basis in D3 waarmee ik kan beginnen
 - een simpele `reduce` functie in mijn code toe te passen
 
+# WO 11-11-20
+## Doel
+De bar chart afmaken, en hier interactie aan toevoegen zodat ik me donderdag kan focussen op het afmaken van de wiki en README
+
+## Gedaan/Problemen
+Het is mij vandaag gelukt om de bar chart af te maken, maar er zit nog geen interactie in verwerkt. D3 vind ik lastiger dan verwacht, en ik kan mij vandaag niet helemaal focussen. Ook ben ik achter een probleem in mijn data filter functies gelopen. Het lukt mij niet om bepaalde objecten te mergen gebaseerd op bijvoorbeeld de stadsnaam. 
+
+Het gaat mij niet lukken om vrijdag de beoordeling te halen, aangezien ik mij morgen ga focussen op het afmaken van de wiki.
+
+## Geleerd
+- D3 kennis verder uitgewerkt met behulp van Curran
