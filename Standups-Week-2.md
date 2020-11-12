@@ -3,10 +3,9 @@
 Datasets doorspitten en een onderwerp bedenken om onderzoek over te doen.
 
 ## Gedaan/Problemen
-iets
+niet ingevuld vandaag
 
 ## Geleerd
-- Verfrissing kennis async await en promises
 
 <br>
 
@@ -41,16 +40,5 @@ Ik heb een aantal onderwerpen bedacht rond de datasets, en veel tijd besteed aan
 
 <br>
 
-# Do 29-10 
-## Doel
-Vandaag wilde ik onderzoek gaan doen naar meerdere delen van JS zoals `map()`, `reduce()`, `filter()` en ook naar de defintie van Functional Programming en of ik dit wel toepas. Als ik ti
-
-## Gedaan/Problemen
-
-## Geleerd
-
-# Vr 30-10 
-## Doel
-## Gedaan/Problemen
-## Geleerd
+De standups van donderdag en vrijdag had ik wel geschreven, maar blijkbaar niet opgeslagen. Helaas zijn staan deze er dus niet tussen.
 
